@@ -1,0 +1,15 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "reliability-review",
+  "description": "A portable agent skill for production reliability and recovery review.",
+  "owner": {
+    "name": "Community Maintainers"
+  },
+  "plugins": [
+    {
+      "name": "reliability-review",
+      "source": "./plugins/reliability-review",
+      "description": "Review production-facing changes for failure modes that can cause outages, corruption, duplication, or silent degradation."
+    }
+  ]
+}

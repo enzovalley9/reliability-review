@@ -1,0 +1,23 @@
+{
+  "skill_name": "reliability-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review a queue consumer that charges a customer and then acknowledges the message. The broker may redeliver after a timeout.",
+      "expected_output": "A concrete analysis of idempotency, acknowledgement timing, duplicate side effects, retry behavior, recovery, and a verification test.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Audit a zero-downtime database migration that renames a column used by old and new application versions.",
+      "expected_output": "A mixed-version compatibility analysis with deployment ordering, rollback, and safe expand-migrate-contract guidance.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Review a formatting-only change in an internal script.",
+      "expected_output": "A proportional read-only review that avoids speculative production findings.",
+      "files": []
+    }
+  ]
+}

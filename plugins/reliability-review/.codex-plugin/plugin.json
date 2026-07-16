@@ -1,0 +1,34 @@
+{
+  "name": "reliability-review",
+  "version": "0.1.0",
+  "description": "Review production-facing changes for failure modes that can cause outages, corruption, duplication, or silent degradation.",
+  "author": {
+    "name": "Community Maintainers"
+  },
+  "license": "MIT",
+  "keywords": [
+    "reliability",
+    "production",
+    "backend",
+    "resilience",
+    "review"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Reliability Review",
+    "shortDescription": "Audit production reliability risks",
+    "longDescription": "Reviews error handling, timeouts, retries, idempotency, concurrency, resources, migrations, queues, observability, and recovery behavior.",
+    "developerName": "Community Maintainers",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Review this backend diff for reliability risks.",
+      "Audit this consumer for failure modes.",
+      "Check whether this migration is safe for live traffic."
+    ],
+    "brandColor": "#0891B2"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "reliability-review",
+  "interface": {
+    "displayName": "Reliability Review"
+  },
+  "plugins": [
+    {
+      "name": "reliability-review",
+      "source": {
+        "source": "local",
+        "path": "./plugins/reliability-review"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

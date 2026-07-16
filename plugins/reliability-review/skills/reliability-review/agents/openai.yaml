@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reliability Review"
+  short_description: "Audit production reliability risks"
+  default_prompt: "Use $reliability-review to trace failure modes and recovery risks in this change."

@@ -1,0 +1,8 @@
+{
+  "name": "reliability-review",
+  "description": "Review production-facing changes for failure modes that can cause outages, corruption, duplication, or silent degradation.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Community Maintainers"
+  }
+}
